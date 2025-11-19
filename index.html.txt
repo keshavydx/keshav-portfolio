@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keshav Yadav | Game Dev</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- 'Outfit' for headers, 'Space Mono' for data -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&family=Space+Mono&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="app-container">
+        
+        <!-- SIDEBAR -->
+        <aside class="sidebar glass-card">
+            <div class="profile-section">
+                <div class="avatar-container">
+                    <!-- Added a class to fix transparency if png -->
+                    <img src="https://github.com/keshavydx.png" alt="Keshav Yadav" class="avatar">
+                    <div class="status-indicator"></div>
+                </div>
+                <h2>Keshav Yadav</h2>
+                <p class="role">Game Developer // Student</p>
+                
+                <div class="coordinates-box">
+                    <span class="icon">📍</span>
+                    <div class="coord-text">
+                        <small>CURRENT LOCATION</small>
+                        <strong>Sikanderpur, Gurugram</strong>
+                        <small class="mono">28.48°N, 77.10°E</small>
+                    </div>
+                </div>
+            </div>
+
+            <nav class="nav-menu">
+                <a href="#hero" class="active">Dashboard</a>
+                <a href="#skills">Skill Matrix</a>
+                <a href="#projects">Projects</a>
+                <a href="#timeline">Timeline</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="social-links">
+                <a href="https://keshav-yadav.itch.io/" target="_blank">Itch.io</a>
+                <a href="https://github.com/keshavydx" target="_blank">GitHub</a>
+                <a href="https://www.linkedin.com/in/keshav-yadav-423538293/" target="_blank">LinkedIn</a>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="content-area">
+            
+            <!-- HERO -->
+            <section id="hero" class="glass-panel intro-panel">
+                <div class="hologram-header">
+                    <span class="badge">UID: 23BCAGD30</span>
+                    <span class="badge">STATUS: OPEN TO WORK</span>
+                </div>
+                <h1>Player One <span class="gradient-text">Ready.</span></h1>
+                <div class="bio-wrapper">
+                    <p id="bio-text"></p><span class="cursor">|</span>
+                </div>
+
+                <div class="stats-row">
+                    <div class="stat-pill">
+                        <span class="mono label">BUGS_FIXED</span>
+                        <span class="mono val counter" data-target="404">0</span>
+                    </div>
+                    <div class="stat-pill">
+                        <span class="mono label">COFFEE_LVL</span>
+                        <span class="mono val">99%</span>
+                    </div>
+                    <div class="stat-pill">
+                        <span class="mono label">GAME_JAMS</span>
+                        <span class="mono val counter" data-target="5">0</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SKILLS -->
+            <section id="skills">
+                <h3 class="section-title">Proficiency Data</h3>
+                <div class="skills-grid">
+                    <div class="glass-card skill-card">
+                        <div class="skill-header">
+                            <span>Unity Engine</span>
+                            <span class="mono">10/10</span>
+                        </div>
+                        <div class="progress-track"><div class="progress-fill" style="width: 100%"></div></div>
+                    </div>
+                    <div class="glass-card skill-card">
+                        <div class="skill-header">
+                            <span>Unreal Engine 5</span>
+                            <span class="mono">7/10</span>
+                        </div>
+                        <div class="progress-track"><div class="progress-fill" style="width: 70%"></div></div>
+                    </div>
+                    <div class="glass-card skill-card">
+                        <div class="skill-header">
+                            <span>C# & C Family</span>
+                            <span class="mono">9/10</span>
+                        </div>
+                        <div class="progress-track"><div class="progress-fill" style="width: 90%"></div></div>
+                    </div>
+                    <div class="glass-card skill-card">
+                        <div class="skill-header">
+                            <span>VR / AR Dev</span>
+                            <span class="mono">8.5/10</span>
+                        </div>
+                        <div class="progress-track"><div class="progress-fill" style="width: 85%"></div></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PROJECTS -->
+            <section id="projects">
+                <h3 class="section-title">Project Archives</h3>
+                <div class="projects-container">
+                    <div class="glass-card project-card">
+                        <div class="p-header">
+                            <h4>Cricket Sim</h4>
+                            <span class="tag">Physics</span>
+                        </div>
+                        <p>Advanced physics simulation focusing on ball materials and trajectory calculations.</p>
+                        <div class="tech-stack mono">Unity • C# • Math</div>
+                    </div>
+
+                    <div class="glass-card project-card">
+                        <div class="p-header">
+                            <h4>Shroom Quest</h4>
+                            <span class="tag">2D Art</span>
+                        </div>
+                        <p>2D Mech-platformer inspired by pixel art classics with custom movement.</p>
+                        <div class="tech-stack mono">Unity • Aseprite</div>
+                    </div>
+
+                    <div class="glass-card project-card">
+                        <div class="p-header">
+                            <h4>Puzzle Rumble</h4>
+                            <span class="tag">Logic</span>
+                        </div>
+                        <p>High-speed puzzle mechanics utilizing complex randomizer algorithms.</p>
+                        <div class="tech-stack mono">C# • Algorithms</div>
+                    </div>
+
+                     <div class="glass-card project-card">
+                        <div class="p-header">
+                            <h4>VR Suite</h4>
+                            <span class="tag">Immersive</span>
+                        </div>
+                        <p>Includes Batting Sim, Astronaut Experience, and VR Art Gallery.</p>
+                        <div class="tech-stack mono">Oculus SDK • XR</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TIMELINE -->
+            <section id="timeline">
+                <h3 class="section-title">Chronology</h3>
+                <div class="glass-card timeline-box">
+                    <div class="timeline-item">
+                        <div class="time mono">2023 - Present</div>
+                        <div class="event">
+                            <h5>BCA (Game Dev Specialisation)</h5>
+                            <p>The NorthCap University. Building the foundations of Game Design & CS.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time mono">Event Log 01</div>
+                        <div class="event">
+                            <h5>India First AI Game Jam</h5>
+                            <p>Participated at Moolchand. Built prototype integrating generative AI assets.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time mono">Event Log 02</div>
+                        <div class="event">
+                            <h5>24HR College Game Jams</h5>
+                            <p>Completed two intense 24-hour dev cycles. Focused on rapid prototyping.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CONTACT -->
+            <section id="contact">
+                <div class="glass-card contact-panel">
+                    <h3>Initialize Contact</h3>
+                    <div class="contact-details">
+                        <a href="mailto:keshavproperty81@gmail.com" class="contact-row">
+                            <span class="mono label">PERSONAL_MAIL</span>
+                            <span class="value">keshavproperty81@gmail.com</span>
+                        </a>
+                        <a href="mailto:23bcagd30@ncuindia.edu" class="contact-row">
+                            <span class="mono label">UNI_MAIL</span>
+                            <span class="value">23bcagd30@ncuindia.edu</span>
+                        </a>
+                        <div class="contact-row">
+                            <span class="mono label">PHONE</span>
+                            <span class="value">+91 85959 92290</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <footer>
+                <p class="mono">DESIGNED BY KESHAV YADAV </p>
+            </footer>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
